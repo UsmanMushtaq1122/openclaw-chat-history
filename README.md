@@ -1,1 +1,0 @@
-# openclaw-chat-history
